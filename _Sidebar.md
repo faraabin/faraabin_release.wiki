@@ -1,5 +1,5 @@
 <div dir="rtl">
 
-* [خانه](https://github.com/faraabin/state_machine_doc/wiki)
+* [خانه](https://github.com/faraabin/faraabin_doc/wiki)
 
 </div>
