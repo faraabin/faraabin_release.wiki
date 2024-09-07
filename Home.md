@@ -5,30 +5,30 @@
 ## فرابین
 
 ## شروع
-- کار با فرابین را شروع کنید
-- گشت و گذاری در فرابین
-- کار با دسته رویداد را شروع کنید
-- کار با متغیر را شروع کنید
-- کار با دیتاباس را شروع کنید
-- کار با دسته دیکت را شروع کنید
-- کار با تابع را شروع کنید
-- کار با کدبلاک را شروع کنید
-- کار با ماشین حالت را شروع کنید
+- [کار با فرابین را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%81%D8%B1%D8%A7%D8%A8%DB%8C%D9%86-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [گشت و گذاری در فرابین](https://github.com/faraabin/faraabin_doc/wiki/%DA%AF%D8%B4%D8%AA-%D9%88-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%D8%A7%D8%A8%DB%8C%D9%86)
+- [کار با دسته رویداد را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با متغیر را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با دیتاباس را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%D8%A7%D8%B3-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با دسته دیکت را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C%DA%A9%D8%AA-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با تابع را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%A8%D8%B9-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با کدبلاک را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%DA%A9%D8%AF%D8%A8%D9%84%D8%A7%DA%A9-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با ماشین حالت را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AD%D8%A7%D9%84%D8%AA-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 
 ## مستندات کتابخانه - فابجکت ها
-- دسته رویداد
-- متغیر
-- دیتاباس
-- دسته دیکت
-- تابع
-- کدبلاک
-- ماشین حالت
+- [دسته رویداد](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF)
+- [متغیر](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%D8%AA%D8%BA%DB%8C%D8%B1)
+- [دیتاباس](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%D8%A7%D8%B3)
+- [دسته دیکت](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C%DA%A9%D8%AA)
+- [تابع](https://github.com/faraabin/faraabin_doc/wiki/%D8%AA%D8%A7%D8%A8%D8%B9)
+- [کدبلاک](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%AF%D8%A8%D9%84%D8%A7%DA%A9)
+- [ماشین حالت](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AD%D8%A7%D9%84%D8%AA)
 
 ## مستندات کتابخانه
-- دسته بندی فابجکت ها
-- حذف کتابخانه از کد
-- ماکروی تنظیمات
-- تخصیص حافظه دینامیک
-- فابجکت های محلی و عمومی
+- [دسته بندی فابجکت ها](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D9%81%D8%A7%D8%A8%D8%AC%DA%A9%D8%AA-%D9%87%D8%A7)
+- [حذف کتابخانه از کد](https://github.com/faraabin/faraabin_doc/wiki/%D8%AD%D8%B0%D9%81-%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-%D8%A7%D8%B2-%DA%A9%D8%AF)
+- [ماکروی تنظیمات](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%D8%A7%DA%A9%D8%B1%D9%88%DB%8C-%D8%AA%D9%86%D8%B8%DB%8C%D9%85%D8%A7%D8%AA)
+- [تخصیص حافظه دینامیک](https://github.com/faraabin/faraabin_doc/wiki/%D8%AA%D8%AE%D8%B5%DB%8C%D8%B5-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-%D8%AF%DB%8C%D9%86%D8%A7%D9%85%DB%8C%DA%A9)
+- [فابجکت های محلی و عمومی](https://github.com/faraabin/faraabin_doc/wiki/%D9%81%D8%A7%D8%A8%D8%AC%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D9%84%DB%8C-%D9%88-%D8%B9%D9%85%D9%88%D9%85%DB%8C)
 
 </div>
