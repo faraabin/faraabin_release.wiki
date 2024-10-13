@@ -13,7 +13,6 @@
 - [کار با دیتاباس را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%D8%A7%D8%B3-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 - [کار با دسته دیکت را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C%DA%A9%D8%AA-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 - [کار با تابع را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%A8%D8%B9-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
-- [کار با کدبلاک را شروع کنید](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%DA%A9%D8%AF%D8%A8%D9%84%D8%A7%DA%A9-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 
 # مستندات کتابخانه - فابجکت ها
 - [دسته رویداد](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF)
