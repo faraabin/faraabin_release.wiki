@@ -23,7 +23,6 @@
 - [دسته دیکت](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C%DA%A9%D8%AA)
 - [تابع](https://github.com/faraabin/faraabin_doc/wiki/%D8%AA%D8%A7%D8%A8%D8%B9)
 - [کدبلاک](https://github.com/faraabin/faraabin_doc/wiki/%DA%A9%D8%AF%D8%A8%D9%84%D8%A7%DA%A9)
-- [ماشین حالت](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AD%D8%A7%D9%84%D8%AA)
 
 ## مستندات کتابخانه
 - [دسته بندی فابجکت ها](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%B3%D8%AA%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D9%81%D8%A7%D8%A8%D8%AC%DA%A9%D8%AA-%D9%87%D8%A7)
