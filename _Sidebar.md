@@ -23,6 +23,7 @@
 # پنجره ها
 - [اکسپلورر (Explorer)](https://github.com/faraabin/faraabin_doc/wiki/%D9%BE%D9%86%D8%AC%D8%B1%D9%87-%D8%A7%DA%A9%D8%B3%D9%BE%D9%84%D9%88%D8%B1%D8%B1)
 - [موتور فرابین (Engine)](https://github.com/faraabin/faraabin_doc/wiki/%D9%BE%D9%86%D8%AC%D8%B1%D9%87-%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D9%81%D8%B1%D8%A7%D8%A8%DB%8C%D9%86)
+- [مشخصات (Properties)](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA)
 
 # رابط کاربری متنی
 - [بش (Bash)](https://github.com/faraabin/faraabin_doc/wiki/%D8%A8%D8%B4)
