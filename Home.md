@@ -21,6 +21,7 @@
 - [میزکار (WorkTable)](https://github.com/faraabin/faraabin_doc/wiki/%D9%85%DB%8C%D8%B2%DA%A9%D8%A7%D8%B1)
 - [نمودار (Plot)](https://github.com/faraabin/faraabin_doc/wiki/%D9%86%D9%85%D9%88%D8%AF%D8%A7%D8%B1)
 - [جعبه رویداد (EventBox)](https://github.com/faraabin/faraabin_doc/wiki/%D8%AC%D8%B9%D8%A8%D9%87-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF)
+- [داشبورد (Dashboard)](https://github.com/faraabin/faraabin_doc/wiki/%D8%AF%D8%A7%D8%B4%D8%A8%D9%88%D8%B1%D8%AF)
 
 ## پنجره ها
 - [اکسپلورر (Explorer)](https://github.com/faraabin/faraabin_doc/wiki/%D9%BE%D9%86%D8%AC%D8%B1%D9%87-%D8%A7%DA%A9%D8%B3%D9%BE%D9%84%D9%88%D8%B1%D8%B1)
