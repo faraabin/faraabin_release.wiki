@@ -16,7 +16,7 @@
 - [کار با دسته رویداد را شروع کنید](https://github.com/faraabin/faraabin_release/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 - [کار با متغیر را شروع کنید](https://github.com/faraabin/faraabin_release/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 - [کار با دیتاباس را شروع کنید](https://github.com/faraabin/faraabin_release/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%D8%A7%D8%B3-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
-- [کار با ظرف فابجکت را شروع کنید](https://github.com/faraabin/faraabin_release/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C%DA%A9%D8%AA-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
+- [کار با ظرف فابجکت را شروع کنید](https://github.com/faraabin/faraabin_release/wiki/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B8%D8%B1%D9%81-%D9%81%D8%A7%D8%A8%D8%AC%DA%A9%D8%AA-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 - [کار با تابع را شروع کنید (CLI)](https://github.com/faraabin/faraabin_release/wiki/(CLI)-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%A8%D8%B9-%D8%B1%D8%A7-%D8%B4%D8%B1%D9%88%D8%B9-%DA%A9%D9%86%DB%8C%D8%AF)
 
 ## رابط کاربری
