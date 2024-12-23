@@ -22,7 +22,7 @@
 برای اینکه بتوانید از قابلیت Function در کد استفاده نمایید لازم است مراحل زیر را انجام دهید:
 - با استفاده از API های کتابخانه فرابین، یک FunctionGroup بسازید.
 - توابعی که کارهای مدنظر شما را پیاده سازی میکنند، داخل این FunctioGroup با کمک API های فرابین تعریف کنید.
-- از طریق DictGroup این توابع را به فرابین معرفی کنید.
+- از طریق Container این توابع را به فرابین معرفی کنید.
 - در رابط کاربری فرابین، آرگومانهای ورودی توابع را بدهید و اجرای آنها را مدیریت کنید.
 
 ## ایجاد یک FunctionGroup و معرفی آن به فرابین
@@ -243,22 +243,22 @@ FARAABIN_FUNCTION_GROUP_DICT_(<FunctionGroup Name>);
 #include "faraabin.h"
 #include "test_fn.h"
 
-// Create dictionary group.
-FARAABIN_DICT_GROUP_DEF_STATIC_(DictGroupFunction);
+// Create container.
+FARAABIN_CONTAINER_DEF_STATIC_(ContainerFunction);
 
-// Implement DictGroup function.
-FARAABIN_DICT_GROUP_FUNC_(DictGroupFunction) {
+// Implement container function.
+FARAABIN_CONTAINER_FUNC_(ContainerFunction) {
 
   FARAABIN_FUNCTION_GROUP_DICT_(TestFunctionGroup);
 
-  FARAABIN_DICT_GROUP_FUNC_END_;
+  FARAABIN_CONTAINER_FUNC_END_;
 }
 
 // Initialization function. (Call it once in your app)
 int Init(void) {
 
-  // Initialize dictionary group.
-  FARAABIN_DictGroup_Init_(&DictGroupFunction);
+  // Initialize container.
+  FARAABIN_Container_Init_(&ContainerFunction);
 
 }
 
@@ -287,23 +287,23 @@ FARAABIN_FUNCTION_GROUP_OBJECT_DICT_(<FunctionGroup Name>, <Object Name>);
 static sLed LED1;
 static sLed LED2;
 
-// Create dictionary group.
-FARAABIN_DICT_GROUP_DEF_STATIC_(DictGroupFunction);
+// Create container.
+FARAABIN_CONTAINER_DEF_STATIC_(ContainerFunction);
 
-// Implement DictGroup function.
-FARAABIN_DICT_GROUP_FUNC_(DictGroupFunction) {
+// Implement container function.
+FARAABIN_CONTAINER_FUNC_(ContainerFunction) {
 
   FARAABIN_FUNCTION_GROUP_OBJECT_DICT_(Led , LED1);
   FARAABIN_FUNCTION_GROUP_OBJECT_DICT_(Led , LED2);
 
-  FARAABIN_DICT_GROUP_FUNC_END_;
+  FARAABIN_CONTAINER_FUNC_END_;
 }
 
 // Initialization function. (Call it once in your app)
 int Init(void) {
 
-  // Initialize dictionary group.
-  FARAABIN_DictGroup_Init_(&DictGroupFunction);
+  // Initialize container.
+  FARAABIN_Container_Init_(&ContainerFunction);
 
 }
 
