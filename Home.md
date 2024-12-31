@@ -7,6 +7,7 @@
 
 - [لغت نامه](https://github.com/faraabin/faraabin_release/wiki/%D9%84%D8%BA%D8%AA-%D9%86%D8%A7%D9%85%D9%87)
 - [فرابین چیست](https://github.com/faraabin/faraabin_release/wiki/%D9%81%D8%B1%D8%A7%D8%A8%DB%8C%D9%86-%DA%86%DB%8C%D8%B3%D8%AA)
+- [سوالات متداول](https://github.com/faraabin/faraabin_release/wiki/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84)
 - [تاریخچه فرابین](https://github.com/faraabin/faraabin_release/wiki/%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DA%86%D9%87-%D9%81%D8%B1%D8%A7%D8%A8%DB%8C%D9%86)
 - [دیتاشیت](https://github.com/faraabin/faraabin_release/wiki/%D8%AF%DB%8C%D8%AA%D8%A7%D8%B4%DB%8C%D8%AA)
 
