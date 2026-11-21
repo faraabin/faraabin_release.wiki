@@ -1,13 +1,13 @@
 {
   "family": "3.0",
-  "sourceEnglishSha256": "35b52483bafa8ab29bc1cd8655158ca107fb1efa962e3fc62de0c1102b8a7fe4",
+  "sourceEnglishSha256": "9a6aec24ad65381d27e0bc593c4a1ec94c1a157b82c1ea28186d101c3598a0fb",
   "releaseSourceSha256": {
     "en": "d407c90faf057352d6b68b8547c9efd3334292aa42e1a9cdaa1a5db7bdf6a6ff",
     "fa": "0f3ff1a21de53e63c455d16d681a55061790f131bd1433de3328d8f6e5265806"
   },
   "pages": 49,
-  "assets": 18,
-  "checkedLinks": 1751,
+  "assets": 20,
+  "checkedLinks": 1767,
   "files": [
     "3.0-EN-api-reference.md",
     "3.0-EN-commands-scripts.md",
@@ -64,12 +64,14 @@
     "assets/3.0/diagrams/fa/connection-workflow.png",
     "assets/3.0/diagrams/fa/experiment-workflow.png",
     "assets/3.0/diagrams/fa/remote-command-path.png",
+    "assets/3.0/screenshots/en/bash-command.png",
     "assets/3.0/screenshots/en/connect-demo.png",
     "assets/3.0/screenshots/en/dashboard.png",
     "assets/3.0/screenshots/en/databus-capture.png",
     "assets/3.0/screenshots/en/databus-trigger.png",
     "assets/3.0/screenshots/en/diagnostic-package.png",
     "assets/3.0/screenshots/en/events.png",
+    "assets/3.0/screenshots/en/mcu-bash.png",
     "assets/3.0/screenshots/en/plot-events.png",
     "assets/3.0/screenshots/en/profiler.png",
     "assets/3.0/screenshots/en/script.png",
