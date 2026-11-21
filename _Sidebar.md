@@ -7,6 +7,7 @@
 
 [All topics](https://github.com/faraabin/faraabin_release/wiki/3.0-EN)
 
+- [What’s new](https://github.com/faraabin/faraabin_release/wiki/3.0-EN-whats-new)
 - [Overview and installation](https://github.com/faraabin/faraabin_release/wiki/3.0-EN-overview)
 - [Getting started](https://github.com/faraabin/faraabin_release/wiki/3.0-EN-getting-started)
 - [The motor simulator](https://github.com/faraabin/faraabin_release/wiki/3.0-EN-motor-simulator)
@@ -36,6 +37,7 @@
 
 [همهٔ موضوع‌ها](https://github.com/faraabin/faraabin_release/wiki/3.0-FA)
 
+- [تغییرات نسخه](https://github.com/faraabin/faraabin_release/wiki/3.0-FA-whats-new)
 - [معرفی و نصب](https://github.com/faraabin/faraabin_release/wiki/3.0-FA-overview)
 - [شروع کار](https://github.com/faraabin/faraabin_release/wiki/3.0-FA-getting-started)
 - [شبیه‌ساز موتور](https://github.com/faraabin/faraabin_release/wiki/3.0-FA-motor-simulator)

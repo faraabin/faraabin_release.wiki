@@ -1,9 +1,13 @@
 {
   "family": "3.0",
   "sourceEnglishSha256": "35b52483bafa8ab29bc1cd8655158ca107fb1efa962e3fc62de0c1102b8a7fe4",
-  "pages": 47,
+  "releaseSourceSha256": {
+    "en": "d407c90faf057352d6b68b8547c9efd3334292aa42e1a9cdaa1a5db7bdf6a6ff",
+    "fa": "0f3ff1a21de53e63c455d16d681a55061790f131bd1433de3328d8f6e5265806"
+  },
+  "pages": 49,
   "assets": 18,
-  "checkedLinks": 1737,
+  "checkedLinks": 1751,
   "files": [
     "3.0-EN-api-reference.md",
     "3.0-EN-commands-scripts.md",
@@ -25,6 +29,7 @@
     "3.0-EN-terminal.md",
     "3.0-EN-troubleshooting.md",
     "3.0-EN-verification.md",
+    "3.0-EN-whats-new.md",
     "3.0-EN-worktable.md",
     "3.0-EN.md",
     "3.0-FA-api-reference.md",
@@ -47,6 +52,7 @@
     "3.0-FA-terminal.md",
     "3.0-FA-troubleshooting.md",
     "3.0-FA-verification.md",
+    "3.0-FA-whats-new.md",
     "3.0-FA-worktable.md",
     "3.0-FA.md",
     "Home.md",
