@@ -1,15 +1,16 @@
 {
   "family": "3.1",
-  "sourceEnglishSha256": "c9ba9118869c828e771249da558f74b8008979e3eb6943452b03280e3e0811d8",
+  "sourceEnglishSha256": "b5ae14044befc71b5fa2c046532bb4604dfd3f29a345c20ff1289a1e87050297",
   "releaseSourceSha256": {
     "en": "3e727a15dfd18fc76e1015e141d66b0951169a6e845bb002c6e27e21b1d033b4",
     "fa": "9eb12edf90b248a3bc85ff1155817ea312ca49fd62720ec63894e93d483e2843"
   },
-  "pages": 49,
+  "pages": 51,
   "assets": 39,
-  "checkedLinks": 1903,
+  "checkedLinks": 1917,
   "files": [
     "3.1-EN-api-reference.md",
+    "3.1-EN-automation-rules.md",
     "3.1-EN-commands-scripts.md",
     "3.1-EN-concepts.md",
     "3.1-EN-dashboard.md",
@@ -33,6 +34,7 @@
     "3.1-EN-worktable.md",
     "3.1-EN.md",
     "3.1-FA-api-reference.md",
+    "3.1-FA-automation-rules.md",
     "3.1-FA-commands-scripts.md",
     "3.1-FA-concepts.md",
     "3.1-FA-dashboard.md",
