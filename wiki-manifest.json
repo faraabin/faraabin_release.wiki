@@ -1,13 +1,13 @@
 {
   "family": "3.1",
-  "sourceEnglishSha256": "cee38ec6d7a92d47a7abb091d1114d1a350b7aee68441681373bc5ce7ecbf5d5",
+  "sourceEnglishSha256": "c9ba9118869c828e771249da558f74b8008979e3eb6943452b03280e3e0811d8",
   "releaseSourceSha256": {
-    "en": "77618463eef8a3cd88b3841daafb6b2435e22cd36e627840e336e6e881c6cc03",
-    "fa": "00928399175d12b6a4b1ad86a9a3c9e8a3b2bda56dace8d8033389dc7647243e"
+    "en": "3e727a15dfd18fc76e1015e141d66b0951169a6e845bb002c6e27e21b1d033b4",
+    "fa": "9eb12edf90b248a3bc85ff1155817ea312ca49fd62720ec63894e93d483e2843"
   },
   "pages": 49,
-  "assets": 34,
-  "checkedLinks": 1863,
+  "assets": 39,
+  "checkedLinks": 1903,
   "files": [
     "3.1-EN-api-reference.md",
     "3.1-EN-commands-scripts.md",
@@ -64,12 +64,16 @@
     "assets/3.1/diagrams/fa/connection-workflow.png",
     "assets/3.1/diagrams/fa/experiment-workflow.png",
     "assets/3.1/diagrams/fa/remote-command-path.png",
+    "assets/3.1/screenshots/en/automation_first_rule.png",
+    "assets/3.1/screenshots/en/automation_notification.png",
+    "assets/3.1/screenshots/en/automation_rules.png",
     "assets/3.1/screenshots/en/bash-command.png",
     "assets/3.1/screenshots/en/connect-demo.png",
     "assets/3.1/screenshots/en/dashboard.png",
     "assets/3.1/screenshots/en/databus-capture.png",
     "assets/3.1/screenshots/en/databus-trigger.png",
     "assets/3.1/screenshots/en/diagnostic-package.png",
+    "assets/3.1/screenshots/en/event_levels.png",
     "assets/3.1/screenshots/en/events.png",
     "assets/3.1/screenshots/en/gadget_checkbox.png",
     "assets/3.1/screenshots/en/gadget_code_timing.png",
@@ -86,6 +90,7 @@
     "assets/3.1/screenshots/en/gadget_toggle_switch.png",
     "assets/3.1/screenshots/en/gadget_value_card.png",
     "assets/3.1/screenshots/en/mcu-bash.png",
+    "assets/3.1/screenshots/en/notification_settings.png",
     "assets/3.1/screenshots/en/plot-events.png",
     "assets/3.1/screenshots/en/profiler.png",
     "assets/3.1/screenshots/en/script.png",
